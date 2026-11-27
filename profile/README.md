@@ -25,9 +25,20 @@ O projeto contempla o desenvolvimento de uma obra literária original, acompanha
 
 ### PUBLICAÇÕES
 
-| Obra | Status |
-| :--- | :--- |
-| **WHITEWAKE — VOLUME I** | Em desenvolvimento |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="360" align="left">Obra</th>
+      <th width="540" align="left">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>WHITEWAKE — VOLUME I</strong></td>
+      <td>Em desenvolvimento</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
@@ -59,14 +70,40 @@ Pertencente à espécie Elyren, apresenta cabelos branco-prateados, olhos dracô
 
 Sua jornada está diretamente relacionada aos mistérios que permeiam a memória, a identidade e a existência.
 
-| Característica | Informação |
-| :--- | :--- |
-| Nome | Sydney Smoke |
-| Espécie | Elyren |
-| Idade | 21 anos |
-| Universo | Asterra |
-| Obra | WHITEWAKE |
-| Manifestação conhecida | Fumaça branca |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="360" align="left">Característica</th>
+      <th width="540" align="left">Informação</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Nome</td>
+      <td>Sydney Smoke</td>
+    </tr>
+    <tr>
+      <td>Espécie</td>
+      <td>Elyren</td>
+    </tr>
+    <tr>
+      <td>Idade</td>
+      <td>21 anos</td>
+    </tr>
+    <tr>
+      <td>Universo</td>
+      <td>Asterra</td>
+    </tr>
+    <tr>
+      <td>Obra</td>
+      <td>WHITEWAKE</td>
+    </tr>
+    <tr>
+      <td>Manifestação conhecida</td>
+      <td>Fumaça branca</td>
+    </tr>
+  </tbody>
+</table>
 
 **[Conheça Sydney Smoke — Perfil oficial da personagem](https://whitewake.notion.site/Sydney-Smoke-42426126ca5681d8a67bdd7ef92f8a81)**
 
@@ -101,9 +138,20 @@ Its narrative explores memory, identity and existence through an original univer
 
 ### Publications
 
-| Title | Status |
-| :--- | :--- |
-| **WHITEWAKE — VOLUME I** | In development |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="360" align="left">Title</th>
+      <th width="540" align="left">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>WHITEWAKE — VOLUME I</strong></td>
+      <td>In development</td>
+    </tr>
+  </tbody>
+</table>
 
 ### Asterra
 
@@ -137,12 +185,32 @@ The archive preserves the major narrative revelations of the literary work.
 
 ## CANAIS OFICIAIS | OFFICIAL CHANNELS
 
-| Plataforma / Platform | Endereço / Address |
-| :--- | :--- |
-| Official Encyclopedia | [whitewake.notion.site](https://whitewake.notion.site/WHITEWAKE-OFFICIAL-ARCHIVE-42426126ca5681f69dcbeb5d3a07afa1) |
-| Sydney Smoke | [Official Character Profile](https://whitewake.notion.site/Sydney-Smoke-42426126ca5681d8a67bdd7ef92f8a81) |
-| GitHub | [github.com/WHITEWAKE](https://github.com/WHITEWAKE) |
-| Contact | [whitewakeofficial@gmail.com](mailto:whitewakeofficial@gmail.com) |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="360" align="left">Plataforma / Platform</th>
+      <th width="540" align="left">Endereço / Address</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Official Encyclopedia</td>
+      <td><a href="https://whitewake.notion.site/WHITEWAKE-OFFICIAL-ARCHIVE-42426126ca5681f69dcbeb5d3a07afa1">whitewake.notion.site</a></td>
+    </tr>
+    <tr>
+      <td>Sydney Smoke</td>
+      <td><a href="https://whitewake.notion.site/Sydney-Smoke-42426126ca5681d8a67bdd7ef92f8a81">Official Character Profile</a></td>
+    </tr>
+    <tr>
+      <td>GitHub</td>
+      <td><a href="https://github.com/WHITEWAKE">github.com/WHITEWAKE</a></td>
+    </tr>
+    <tr>
+      <td>Contact</td>
+      <td><a href="mailto:whitewakeofficial@gmail.com">whitewakeofficial@gmail.com</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
