@@ -1,11 +1,11 @@
 
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/WHITEWAKE/.github/main/profile/banner-whitewake.png" alt="Sydney Smoke sob as duas luas de Asterra — Ilustração oficial de WHITEWAKE" width="100%">
+
 # WHITEWAKE
 
 ### OFFICIAL ARCHIVE
-
-**O QUE FICOU DE MIM**
 
 *Uma obra sobre memória, identidade e existência.*
 
@@ -23,9 +23,11 @@ Sua narrativa explora a natureza da memória, os limites da identidade e as cons
 
 O projeto contempla o desenvolvimento de uma obra literária original, acompanhada de ilustrações oficiais, estudos de personagens, cartografia, construção de mundo e uma enciclopédia dedicada ao seu universo.
 
-### WHITEWAKE — O QUE FICOU DE MIM
+### PUBLICAÇÕES
 
-**Volume I — Em desenvolvimento**
+| Obra | Status |
+| :--- | :--- |
+| **WHITEWAKE — VOLUME I** | Em desenvolvimento |
 
 ---
 
@@ -42,6 +44,14 @@ Sua geografia, história, cultura e estruturas de poder integram um projeto cont
 ## PERSONAGENS EM DESTAQUE
 
 ### Sydney Smoke
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/WHITEWAKE/.github/main/profile/sydney-smoke.png" alt="Sydney Smoke, protagonista de WHITEWAKE, com cabelos branco-prateados, olhos dracônicos, orelhas Elyren e traje branco, preto e dourado" width="420">
+
+<p><i>Sydney Smoke — Ilustração oficial de WHITEWAKE.</i></p>
+
+</div>
 
 **Sydney Smoke** é a protagonista de WHITEWAKE.
 
@@ -66,7 +76,7 @@ O artigo reúne informações oficiais, características físicas, personalidade
 
 ## ENCICLOPÉDIA OFICIAL
 
-O WHITEWAKE — OFFICIAL ARCHIVE é o acervo público dedicado à documentação do universo da obra.
+O **WHITEWAKE — OFFICIAL ARCHIVE** é o acervo público dedicado à documentação do universo da obra.
 
 Seu conteúdo será expandido progressivamente, contemplando:
 
@@ -85,13 +95,27 @@ A divulgação de informações respeita o desenvolvimento narrativo da obra, pr
 
 ## ABOUT WHITEWAKE
 
-WHITEWAKE is an independent literary project combining dark fantasy, mystery, supernatural fiction and metaphysical horror, set in the fictional world of Asterra.
+**WHITEWAKE** is an independent literary project combining dark fantasy, mystery, supernatural fiction and metaphysical horror, set in the fictional world of **Asterra**.
 
 Its narrative explores memory, identity and existence through an original universe supported by extensive worldbuilding, character development, cartography and official artwork.
 
+### Publications
+
+| Title | Status |
+| :--- | :--- |
+| **WHITEWAKE — VOLUME I** | In development |
+
+### Asterra
+
+Asterra is the fictional world of WHITEWAKE.
+
+Beneath two moons, civilizations, species, organizations and supernatural phenomena coexist in a world whose reality extends beyond conventional understanding.
+
+Its geography, history, cultures and power structures are part of an ongoing worldbuilding project.
+
 ### Sydney Smoke
 
-Sydney Smoke is the main protagonist of WHITEWAKE.
+**Sydney Smoke** is the main protagonist of WHITEWAKE.
 
 A member of the Elyren species, she is distinguished by her silver-white hair, draconic eyes and ability to manifest white smoke.
 
@@ -105,6 +129,8 @@ The WHITEWAKE Official Archive is a public encyclopedia dedicated to the fiction
 
 Its collection includes character profiles, worldbuilding documentation and official illustrations, with new material being introduced progressively.
 
+The archive preserves the major narrative revelations of the literary work.
+
 **[Explore the WHITEWAKE Official Archive](https://whitewake.notion.site/WHITEWAKE-OFFICIAL-ARCHIVE-42426126ca5681f69dcbeb5d3a07afa1)**
 
 ---
@@ -116,19 +142,21 @@ Its collection includes character profiles, worldbuilding documentation and offi
 | Official Encyclopedia | [whitewake.notion.site](https://whitewake.notion.site/WHITEWAKE-OFFICIAL-ARCHIVE-42426126ca5681f69dcbeb5d3a07afa1) |
 | Sydney Smoke | [Official Character Profile](https://whitewake.notion.site/Sydney-Smoke-42426126ca5681d8a67bdd7ef92f8a81) |
 | GitHub | [github.com/WHITEWAKE](https://github.com/WHITEWAKE) |
-| Contact | whitewakeofficial@gmail.com |
+| Contact | [whitewakeofficial@gmail.com](mailto:whitewakeofficial@gmail.com) |
 
 ---
 
 ## DIREITOS AUTORAIS | COPYRIGHT
 
-© 2026 WHITEWAKE. Todos os direitos reservados.
+**© 2026 WHITEWAKE. Todos os direitos reservados.**
 
 Os personagens, conceitos narrativos, textos, elementos ficcionais e materiais visuais originais de WHITEWAKE estão sujeitos à proteção autoral aplicável.
 
 A disponibilização pública deste acervo não constitui concessão de licença aberta sobre seu conteúdo.
 
-All rights reserved. Public access to this archive does not constitute an open license to its original literary or artistic content.
+**All rights reserved.**
+
+Public access to this archive does not constitute an open license to its original literary or artistic content.
 
 ---
 
@@ -138,6 +166,8 @@ All rights reserved. Public access to this archive does not constitute an open l
 
 *Memory. Identity. Existence.*
 
-**ASTER­RA — OFFICIAL ARCHIVE**
+**ASTERRA — OFFICIAL ARCHIVE**
+
+[Official Encyclopedia](https://whitewake.notion.site/WHITEWAKE-OFFICIAL-ARCHIVE-42426126ca5681f69dcbeb5d3a07afa1)
 
 </div>
